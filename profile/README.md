@@ -49,8 +49,12 @@ asset tabs, plus an optional server part that runs in its own locked-down contai
 touches the database: it calls the Atlas API with a short-lived token, limited to the scopes an
 administrator approved.
 
+The SDK is not on npm yet, so build it from source next to your extension:
+
 ```sh
-npm i -D @atlas-cmdb/extension-sdk @atlas-cmdb/ui vite svelte @sveltejs/vite-plugin-svelte
+git clone https://github.com/atlas-cmdb/extension-sdk ../extension-sdk
+(cd ../extension-sdk && npm install && npm run build)
+npm i -D ../extension-sdk/packages/extension-sdk ../extension-sdk/packages/ui vite svelte @sveltejs/vite-plugin-svelte
 npx atlas-ext keygen acme --out ~/.atlas-keys            # once per publisher
 npx atlas-ext validate
 npx atlas-ext build --key ~/.atlas-keys/acme.key         # → dist/<id>-<version>.atlasx
