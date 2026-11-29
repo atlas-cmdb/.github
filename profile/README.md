@@ -11,7 +11,8 @@
 
 <p align="center">
   <b>Know what you run, where it runs.</b><br>
-  One place for your assets, racks and services, and everything that depends on them.
+  One place for your assets, racks and services, and everything that depends on them.<br>
+  <sub>A solution by <a href="https://projectsource.nl">ProjectSource V.o.F.</a></sub>
 </p>
 
 <p align="center">
