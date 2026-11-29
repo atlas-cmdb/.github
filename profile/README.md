@@ -49,12 +49,11 @@ asset tabs, plus an optional server part that runs in its own locked-down contai
 touches the database: it calls the Atlas API with a short-lived token, limited to the scopes an
 administrator approved.
 
-The SDK is not on npm yet, so build it from source next to your extension:
+[![npm](https://img.shields.io/npm/v/@atlas-cmdb/extension-sdk?label=%40atlas-cmdb%2Fextension-sdk)](https://www.npmjs.com/package/@atlas-cmdb/extension-sdk)
+[![npm](https://img.shields.io/npm/v/@atlas-cmdb/ui?label=%40atlas-cmdb%2Fui)](https://www.npmjs.com/package/@atlas-cmdb/ui)
 
 ```sh
-git clone https://github.com/atlas-cmdb/extension-sdk ../extension-sdk
-(cd ../extension-sdk && npm install && npm run build)
-npm i -D ../extension-sdk/packages/extension-sdk ../extension-sdk/packages/ui vite svelte @sveltejs/vite-plugin-svelte
+npm i -D @atlas-cmdb/extension-sdk @atlas-cmdb/ui vite svelte @sveltejs/vite-plugin-svelte
 npx atlas-ext keygen acme --out ~/.atlas-keys            # once per publisher
 npx atlas-ext validate
 npx atlas-ext build --key ~/.atlas-keys/acme.key         # → dist/<id>-<version>.atlasx
